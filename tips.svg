@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="100%">
+<rect width="600" height="200" fill="#000"/>
+<rect x="3" y="3" width="594" height="194" fill="none" stroke="#00ff41" stroke-opacity="0.4"/>
+<rect x="3" y="3" width="594" height="28" fill="#0d1117"/>
+<circle cx="20" cy="17" r="5" fill="#ff0040"/>
+<circle cx="38" cy="17" r="5" fill="#ffbd2e"/>
+<circle cx="56" cy="17" r="5" fill="#00ff41"/>
+<text x="80" y="22" font-family="monospace" font-size="13" fill="#8b949e">fauss07@sec:~$ tip --random</text>
+
+<g font-family="monospace">
+<text x="20" y="62" font-size="15" font-weight="bold" fill="#ff0040">[!] ALERTA DE SEGURIDAD</text>
+
+<g>
+<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.115;.125;1" dur="40s" repeatCount="indefinite"/>
+<text x="580" y="62" font-size="13" fill="#00e5ff" text-anchor="end">consejo 1/8</text>
+<text x="20" y="108" font-size="16" fill="#00ff41">Usá una contraseña distinta en cada cuenta</text>
+<text x="20" y="134" font-size="16" fill="#c9d1d9">y guardalas en un gestor de contraseñas.</text>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.125;.135;.24;.25;1" dur="40s" repeatCount="indefinite"/>
+<text x="580" y="62" font-size="13" fill="#00e5ff" text-anchor="end">consejo 2/8</text>
+<text x="20" y="108" font-size="16" fill="#00ff41">Activá la verificación en dos pasos (2FA),</text>
+<text x="20" y="134" font-size="16" fill="#c9d1d9">sobre todo en tu correo principal.</text>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.25;.26;.365;.375;1" dur="40s" repeatCount="indefinite"/>
+<text x="580" y="62" font-size="13" fill="#00e5ff" text-anchor="end">consejo 3/8</text>
+<text x="20" y="108" font-size="16" fill="#00ff41">Antes de tocar un link, mirá bien el dominio:</text>
+<text x="20" y="134" font-size="16" fill="#c9d1d9">el phishing imita nombres conocidos.</text>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.375;.385;.49;.5;1" dur="40s" repeatCount="indefinite"/>
+<text x="580" y="62" font-size="13" fill="#00e5ff" text-anchor="end">consejo 4/8</text>
+<text x="20" y="108" font-size="16" fill="#00ff41">Nunca subas claves, tokens ni archivos .env</text>
+<text x="20" y="134" font-size="16" fill="#c9d1d9">a GitHub. Usá .gitignore desde el inicio.</text>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.5;.51;.615;.625;1" dur="40s" repeatCount="indefinite"/>
+<text x="580" y="62" font-size="13" fill="#00e5ff" text-anchor="end">consejo 5/8</text>
+<text x="20" y="108" font-size="16" fill="#00ff41">Mantené el sistema y las apps actualizados:</text>
+<text x="20" y="134" font-size="16" fill="#c9d1d9">muchas fallas ya tienen parche.</text>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.625;.635;.74;.75;1" dur="40s" repeatCount="indefinite"/>
+<text x="580" y="62" font-size="13" fill="#00e5ff" text-anchor="end">consejo 6/8</text>
+<text x="20" y="108" font-size="16" fill="#00ff41">Desconfiá del WiFi público para entrar</text>
+<text x="20" y="134" font-size="16" fill="#c9d1d9">a cuentas importantes. Usá datos o VPN.</text>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.75;.76;.865;.875;1" dur="40s" repeatCount="indefinite"/>
+<text x="580" y="62" font-size="13" fill="#00e5ff" text-anchor="end">consejo 7/8</text>
+<text x="20" y="108" font-size="16" fill="#00ff41">Nunca guardes contraseñas en texto plano:</text>
+<text x="20" y="134" font-size="16" fill="#c9d1d9">guardalas siempre con hash y salt.</text>
+</g>
+
+<g opacity="0">
+<animate attributeName="opacity" values="0;0;1;1" keyTimes="0;.875;.885;1" dur="40s" repeatCount="indefinite"/>
+<text x="580" y="62" font-size="13" fill="#00e5ff" text-anchor="end">consejo 8/8</text>
+<text x="20" y="108" font-size="16" fill="#00ff41">Ningún banco te pide la clave por mensaje.</text>
+<text x="20" y="134" font-size="16" fill="#c9d1d9">Si te apuran, desconfiá.</text>
+</g>
+</g>
+
+<rect x="20" y="168" width="560" height="3" fill="#00ff41" opacity="0.15"/>
+<rect x="20" y="168" width="0" height="3" fill="#00ff41"><animate attributeName="width" values="0;560" dur="5s" repeatCount="indefinite"/></rect>
+<text x="20" y="190" font-family="monospace" font-size="12" fill="#8b949e">siguiente consejo en 5s<tspan fill="#00ff41">_<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+</svg>
