@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 210" width="100%">
+<g font-family="monospace" font-size="16" fill="#c9d1d9">
+<text x="15" y="25">C#</text>
+<line x1="90" y1="20" x2="490" y2="20" stroke="#00ff41" stroke-width="12" stroke-dasharray="8 3" opacity="0.12"/>
+<line x1="90" y1="20" x2="90" y2="20" stroke="#00ff41" stroke-width="12" stroke-dasharray="8 3"><animate attributeName="x2" values="90;410;410" keyTimes="0;.25;1" dur="8s" begin="0s" repeatCount="indefinite"/></line>
+<text x="505" y="25">80%</text>
+
+<text x="15" y="53">.NET</text>
+<line x1="90" y1="48" x2="490" y2="48" stroke="#00ff41" stroke-width="12" stroke-dasharray="8 3" opacity="0.12"/>
+<line x1="90" y1="48" x2="90" y2="48" stroke="#00ff41" stroke-width="12" stroke-dasharray="8 3"><animate attributeName="x2" values="90;370;370" keyTimes="0;.25;1" dur="8s" begin="0.2s" repeatCount="indefinite"/></line>
+<text x="505" y="53">70%</text>
+
+<text x="15" y="81">POO</text>
+<line x1="90" y1="76" x2="490" y2="76" stroke="#00ff41" stroke-width="12" stroke-dasharray="8 3" opacity="0.12"/>
+<line x1="90" y1="76" x2="90" y2="76" stroke="#00ff41" stroke-width="12" stroke-dasharray="8 3"><animate attributeName="x2" values="90;370;370" keyTimes="0;.25;1" dur="8s" begin="0.4s" repeatCount="indefinite"/></line>
+<text x="505" y="81">70%</text>
+
+<text x="15" y="109">Git</text>
+<line x1="90" y1="104" x2="490" y2="104" stroke="#00ff41" stroke-width="12" stroke-dasharray="8 3" opacity="0.12"/>
+<line x1="90" y1="104" x2="90" y2="104" stroke="#00ff41" stroke-width="12" stroke-dasharray="8 3"><animate attributeName="x2" values="90;330;330" keyTimes="0;.25;1" dur="8s" begin="0.6s" repeatCount="indefinite"/></line>
+<text x="505" y="109">60%</text>
+
+<text x="15" y="137">Godot</text>
+<line x1="90" y1="132" x2="490" y2="132" stroke="#00ff41" stroke-width="12" stroke-dasharray="8 3" opacity="0.12"/>
+<line x1="90" y1="132" x2="90" y2="132" stroke="#00ff41" stroke-width="12" stroke-dasharray="8 3"><animate attributeName="x2" values="90;310;310" keyTimes="0;.25;1" dur="8s" begin="0.8s" repeatCount="indefinite"/></line>
+<text x="505" y="137">55%</text>
+
+<text x="15" y="165">React</text>
+<line x1="90" y1="160" x2="490" y2="160" stroke="#00e5ff" stroke-width="12" stroke-dasharray="8 3" opacity="0.12"/>
+<line x1="90" y1="160" x2="90" y2="160" stroke="#00e5ff" stroke-width="12" stroke-dasharray="8 3"><animate attributeName="x2" values="90;230;230" keyTimes="0;.25;1" dur="8s" begin="1s" repeatCount="indefinite"/></line>
+<text x="505" y="165">35%</text>
+
+<text x="15" y="193">ESP32</text>
+<line x1="90" y1="188" x2="490" y2="188" stroke="#00e5ff" stroke-width="12" stroke-dasharray="8 3" opacity="0.12"/>
+<line x1="90" y1="188" x2="90" y2="188" stroke="#00e5ff" stroke-width="12" stroke-dasharray="8 3"><animate attributeName="x2" values="90;210;210" keyTimes="0;.25;1" dur="8s" begin="1.2s" repeatCount="indefinite"/></line>
+<text x="505" y="193">30%</text>
+</g>
+</svg>
