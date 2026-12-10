@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:003b1a,100:00ff41&height=220&section=header&text=Fauss07&fontSize=64&fontColor=00ff41&animation=fadeIn&fontAlignY=42&desc=%5B%20Backend%20%C2%B7%20Juegos%20%C2%B7%20Ciberseguridad%20%5D&descAlignY=64&descSize=16&descColor=c9d1d9" width="100%" alt="Fauss07" />
+<img src="https://raw.githubusercontent.com/Fauss07/Fauss07/main/header.svg" width="100%" alt="Fauss07" />
 
 <a href="https://github.com/Fauss07">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=900&color=00FF41&center=true&vCenter=true&width=420&height=45&lines=%3E+whoami;Estudiante+de+Programaci%C3%B3n+%7C+UTN;Backend+con+C%23+y+.NET;RTS+para+celular+en+Godot;Ciberseguridad+%2B+IoT+con+ESP32" alt="Typing SVG" />
