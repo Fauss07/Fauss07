@@ -11,11 +11,15 @@
 ![Visitas](https://komarev.com/ghpvc/?username=Fauss07&label=VISITAS&color=00ff41&style=for-the-badge&labelColor=0d1117)
 ![Seguidores](https://img.shields.io/github/followers/Fauss07?label=SEGUIDORES&style=for-the-badge&color=00e5ff&labelColor=0d1117&logo=github&logoColor=00e5ff)
 
+<br/>
+
+<img src="https://raw.githubusercontent.com/Fauss07/Fauss07/main/boot.svg" width="100%" alt="Arranque del sistema" />
+
 </div>
 
----
+<img src="https://raw.githubusercontent.com/Fauss07/Fauss07/main/divider.svg" width="100%" alt="" />
 
-## 🛡️ `./sobre_mi.sh`
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&color=00FF41&center=false&vCenter=true&width=380&height=36&repeat=false&lines=%24+.%2Fsobre_mi.sh" alt="sobre_mi" />
 
 ```bash
 $ cat perfil.txt
@@ -29,12 +33,11 @@ juego     : RTS móvil en Godot
 proyecto  : Ciberseguridad
 iot       : ESP32 (explorando)
 ahora     : POO + buenas prácticas Git
-estado    : [ONLINE] 🟢
 ```
 
----
+<img src="https://raw.githubusercontent.com/Fauss07/Fauss07/main/divider.svg" width="100%" alt="" />
 
-## ⚙️ `stack --list`
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&color=00FF41&center=false&vCenter=true&width=380&height=36&repeat=false&lines=%24+stack+--list" alt="stack" />
 
 <div align="center">
 
@@ -50,39 +53,23 @@ estado    : [ONLINE] 🟢
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/Fauss07/Fauss07/main/divider.svg" width="100%" alt="" />
 
-## 📂 `ls ./proyectos`
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&color=00FF41&center=false&vCenter=true&width=380&height=36&repeat=false&lines=%24+skills+--nivel" alt="skills" />
 
-### 🔐 Proyecto final: Monitor de seguridad
-> Aplicación de ciberseguridad con backend, frontend y base de datos, pensada para escalar y resolver un problema real.
+<img src="https://raw.githubusercontent.com/Fauss07/Fauss07/main/skills.svg" width="100%" alt="Nivel de habilidades" />
 
-![C#](https://img.shields.io/badge/C%23-0d1117?style=flat-square&logo=csharp&logoColor=00ff41)
-![React](https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=00e5ff)
-![Estado](https://img.shields.io/badge/estado-en_desarrollo-0d1117?style=flat-square&labelColor=0d1117&color=ff0040)
+<img src="https://raw.githubusercontent.com/Fauss07/Fauss07/main/divider.svg" width="100%" alt="" />
 
-### 🏥 [GestionTurnos](https://github.com/Fauss07/GestionTurnos)
-> Sistema de turnos para una clínica: pacientes, profesionales, horarios y control de feriados con una API de Argentina.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&color=00FF41&center=false&vCenter=true&width=380&height=36&repeat=false&lines=%24+ls+.%2Fproyectos" alt="proyectos" />
 
-![C#](https://img.shields.io/badge/C%23-0d1117?style=flat-square&logo=csharp&logoColor=00ff41)
-![.NET](https://img.shields.io/badge/.NET-0d1117?style=flat-square&logo=dotnet&logoColor=00ff41)
-![LINQ](https://img.shields.io/badge/LINQ-0d1117?style=flat-square&color=0d1117&labelColor=0d1117&logoColor=00e5ff)
+<img src="https://raw.githubusercontent.com/Fauss07/Fauss07/main/projects.svg" width="100%" alt="Proyectos" />
 
-### 🏰 RTS para celular
-> Estrategia estilo Age of Empires: cámara táctil, unidades que esquivan obstáculos, recolección de recursos, construcción y producción de aldeanos.
+🔗 Código de [GestionTurnos](https://github.com/Fauss07/GestionTurnos)
 
-![Godot](https://img.shields.io/badge/Godot-0d1117?style=flat-square&logo=godotengine&logoColor=00ff41)
-![GDScript](https://img.shields.io/badge/GDScript-0d1117?style=flat-square&logo=godotengine&logoColor=00e5ff)
+<img src="https://raw.githubusercontent.com/Fauss07/Fauss07/main/divider.svg" width="100%" alt="" />
 
-### 📡 Alarma casera con Arduino + ESP32
-> Alarma de seguridad con teclado, sensores y avisos por Telegram. Mi puerta de entrada al IoT.
-
-![Arduino](https://img.shields.io/badge/Arduino-0d1117?style=flat-square&logo=arduino&logoColor=00ff41)
-![ESP32](https://img.shields.io/badge/ESP32-0d1117?style=flat-square&logo=espressif&logoColor=ff0040)
-
----
-
-## 📊 `git stats`
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&color=00FF41&center=false&vCenter=true&width=380&height=36&repeat=false&lines=%24+git+stats" alt="git stats" />
 
 <div align="center">
 
@@ -94,22 +81,19 @@ estado    : [ONLINE] 🟢
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/Fauss07/Fauss07/main/divider.svg" width="100%" alt="" />
 
-## 🐍 `tail -f actividad.log`
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&color=00FF41&center=false&vCenter=true&width=380&height=36&repeat=false&lines=%24+tail+-f+actividad.log" alt="actividad" />
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fauss07/Fauss07/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Fauss07/Fauss07/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake" />
-</picture>
+<img src="https://raw.githubusercontent.com/Fauss07/Fauss07/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake" />
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/Fauss07/Fauss07/main/divider.svg" width="100%" alt="" />
 
-## 🎯 `cat objetivos.md`
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&color=00FF41&center=false&vCenter=true&width=380&height=36&repeat=false&lines=%24+cat+objetivos.md" alt="objetivos" />
 
 - [x] Armar un sistema de turnos con POO en C#
 - [x] Cámara táctil y unidades funcionando en mi RTS
@@ -117,14 +101,12 @@ estado    : [ONLINE] 🟢
 - [ ] ⚛️ Aprender React para el frontend
 - [ ] 📡 Construir mi primer proyecto serio con ESP32
 
----
-
 <div align="center">
 
 ```bash
 $ echo "Primero que funcione, después que sea prolijo, después que sea rápido."
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:003b1a,100:000000&height=100&section=footer" width="100%" alt="footer" />
+<img src="https://raw.githubusercontent.com/Fauss07/Fauss07/main/footer.svg" width="100%" alt="Fin de transmisión" />
 
 </div>
