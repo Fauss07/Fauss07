@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 590" width="100%">
+<g font-family="monospace">
+
+<rect x="20" y="10" width="560" height="130" fill="#0d1117" stroke="#00ff41" stroke-opacity="0.25"/>
+<rect x="20" y="10" width="560" height="130" fill="none" stroke="#00ff41" stroke-width="2" stroke-dasharray="160 1220"><animate attributeName="stroke-dashoffset" values="0;-1380" dur="6s" repeatCount="indefinite"/></rect>
+<text x="40" y="40" font-size="18" font-weight="bold" fill="#00ff41">Proyecto final: Monitor de seguridad</text>
+<text x="565" y="40" font-size="12" fill="#ff0040" text-anchor="end">EN DESARROLLO</text>
+<text x="40" y="72" font-size="15" fill="#c9d1d9">Backend + frontend + base de datos,</text>
+<text x="40" y="94" font-size="15" fill="#c9d1d9">pensado para escalar y resolver un problema real.</text>
+<text x="40" y="122" font-size="14" fill="#00e5ff">stack: C# &#183; React</text>
+
+<rect x="20" y="154" width="560" height="130" fill="#0d1117" stroke="#00ff41" stroke-opacity="0.25"/>
+<rect x="20" y="154" width="560" height="130" fill="none" stroke="#00ff41" stroke-width="2" stroke-dasharray="160 1220"><animate attributeName="stroke-dashoffset" values="0;-1380" dur="6s" begin="-1.5s" repeatCount="indefinite"/></rect>
+<text x="40" y="184" font-size="18" font-weight="bold" fill="#00ff41">GestionTurnos</text>
+<text x="565" y="184" font-size="12" fill="#00ff41" text-anchor="end">ESTABLE</text>
+<text x="40" y="216" font-size="15" fill="#c9d1d9">Turnos para cl&#237;nica: pacientes, profesionales,</text>
+<text x="40" y="238" font-size="15" fill="#c9d1d9">horarios y feriados con API de Argentina.</text>
+<text x="40" y="266" font-size="14" fill="#00e5ff">stack: C# &#183; .NET &#183; LINQ</text>
+
+<rect x="20" y="298" width="560" height="130" fill="#0d1117" stroke="#00ff41" stroke-opacity="0.25"/>
+<rect x="20" y="298" width="560" height="130" fill="none" stroke="#00ff41" stroke-width="2" stroke-dasharray="160 1220"><animate attributeName="stroke-dashoffset" values="0;-1380" dur="6s" begin="-3s" repeatCount="indefinite"/></rect>
+<text x="40" y="328" font-size="18" font-weight="bold" fill="#00ff41">RTS para celular</text>
+<text x="565" y="328" font-size="12" fill="#ff0040" text-anchor="end">EN DESARROLLO</text>
+<text x="40" y="360" font-size="15" fill="#c9d1d9">Estilo Age of Empires: c&#225;mara t&#225;ctil, unidades,</text>
+<text x="40" y="382" font-size="15" fill="#c9d1d9">recursos, construcci&#243;n y producci&#243;n de aldeanos.</text>
+<text x="40" y="410" font-size="14" fill="#00e5ff">stack: Godot &#183; GDScript</text>
+
+<rect x="20" y="442" width="560" height="130" fill="#0d1117" stroke="#00ff41" stroke-opacity="0.25"/>
+<rect x="20" y="442" width="560" height="130" fill="none" stroke="#00ff41" stroke-width="2" stroke-dasharray="160 1220"><animate attributeName="stroke-dashoffset" values="0;-1380" dur="6s" begin="-4.5s" repeatCount="indefinite"/></rect>
+<text x="40" y="472" font-size="18" font-weight="bold" fill="#00ff41">Alarma Arduino + ESP32</text>
+<text x="565" y="472" font-size="12" fill="#ff0040" text-anchor="end">EN DESARROLLO</text>
+<text x="40" y="504" font-size="15" fill="#c9d1d9">Alarma casera con teclado, sensores y avisos</text>
+<text x="40" y="526" font-size="15" fill="#c9d1d9">por Telegram. Mi puerta de entrada al IoT.</text>
+<text x="40" y="554" font-size="14" fill="#00e5ff">stack: Arduino &#183; ESP32 &#183; IoT</text>
+
+</g>
+</svg>
