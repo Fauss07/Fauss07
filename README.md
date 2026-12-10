@@ -69,6 +69,12 @@ ahora     : POO + buenas prácticas Git
 
 <img src="https://raw.githubusercontent.com/Fauss07/Fauss07/main/divider.svg" width="100%" alt="" />
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&color=00FF41&center=false&vCenter=true&width=380&height=36&repeat=false&lines=%24+tip+--random" alt="tip" />
+
+<img src="https://raw.githubusercontent.com/Fauss07/Fauss07/main/tips.svg" width="100%" alt="Consejos de seguridad" />
+
+<img src="https://raw.githubusercontent.com/Fauss07/Fauss07/main/divider.svg" width="100%" alt="" />
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&color=00FF41&center=false&vCenter=true&width=380&height=36&repeat=false&lines=%24+git+stats" alt="git stats" />
 
 <div align="center">
